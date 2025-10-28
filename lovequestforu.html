@@ -1,0 +1,40 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Devansh's Love Quest 💘</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>💖 Devansh's Love Quest 💖</h1>
+    <div id="level1" class="level">
+      <h2>Level 1: You're a Goddess 😍</h2>
+      <p>Why are you so beautiful, hot, and sexy?</p>
+      <input type="text" id="answer1">
+      <button onclick="nextLevel(1)">Submit</button>
+      <p id="response1"></p>
+    </div>
+
+    <div id="level2" class="level hidden">
+      <h2>Level 2: Why Me? 💘</h2>
+      <p>What do you love most about Devansh?</p>
+      <input type="text" id="answer2">
+      <button onclick="nextLevel(2)">Submit</button>
+      <p id="response2"></p>
+    </div>
+
+    <div id="level3" class="level hidden">
+      <h2>Level 3: You Win! 🎉</h2>
+      <button onclick="showBouquet()">Reveal Your Gift</button>
+      <div id="bouquet" class="hidden">
+        <img src="bouquet.png" alt="Bouquet of Flowers">
+        <p>💐 For the queen of my heart — from Devansh 💐</p>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
